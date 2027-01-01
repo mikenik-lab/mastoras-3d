@@ -18,7 +18,7 @@
   "nikos_files": {
     "docs/index.html": "eba4dd5ac9c2d4c82e5ff8d0af9eeea7f2d88428656232d3d716a1d1a1fb2618",
     "mastoras_3d/lib/models/repair_models.dart": "14673a5f7b6f769c538002d38efc4821f19a48d0dbe3dcc680c0f2e10e763fc9",
-    "mastoras_3d/lib/services/diagnosis_matcher.dart": "fc1a05a2bd32a3e01d508b8405db9fa6b2c459240116aeba704b3f1aa5ddbfb2",
+    "mastoras_3d/lib/services/diagnosis_matcher.dart": "f2a1a5f1aa5381f43a86c56dbe40c77b8b12bb844c9aa703dadbd070ccf8dffd",
     "mastoras_3d/lib/services/learning_queue_service.dart": "dda58ede91b09e4e392705ff23de0e8a9ecac6b799a66a9b2b210e79a768cf47",
     "mastoras_3d/lib/services/places_service.dart": "761a94632aae44558593ba24649d45d9b230d5fb0aaea4c9fe91f5a9b3bf2ca0",
     "mastoras_3d/lib/services/question_log_service.dart": "4e5ab2af013395ba4e86500fe41f97b2556871270295cee6bcaa117285f57035",
@@ -27,7 +27,7 @@
     "mastoras_3d/lib/services/voice_photo_service.dart": "24267d6a7fd04d2ac13e471b9e415f6be859dd0b49d304199b95bf724ff19eb8",
     "mastoras_3d/lib/state/app_state.dart": "c8a61a9e4700124532940c2b36b8d9d0791c2ce98b0243d1e3c683f74625bc0d",
     "mastoras_3d/pubspec.yaml": "c274d4d6f728670a50466ea3e31ecd910f591e5b2e367d137f497a69b8cd0cb4",
-    "mastoras_3d/test/widget_test.dart": "44e8897918eec94e745a6b0f93512f83a7a8577fed5df2cbe9179bfb3b603850"
+    "mastoras_3d/test/widget_test.dart": "13e5a82c2f4f8b9c883f4b20122def481fe23f36c1865612b26c9b006d2a4eb2"
   },
   "nikos_meta": {
     "dart_files": 16,
@@ -35,20 +35,20 @@
     "web_build_ready": true
   },
   "sofia_files": {
-    "mastoras_3d/lib/data/repair_catalog.dart": "e3eaadf8dcfb432d58fc877e4e2e172c87b1b06d8b9135194a247c44817b03c0",
-    "mastoras_3d/lib/services/diagnosis_matcher.dart": "fc1a05a2bd32a3e01d508b8405db9fa6b2c459240116aeba704b3f1aa5ddbfb2",
+    "mastoras_3d/lib/data/repair_catalog.dart": "bd578ccc8557a4536237719bc95b68042a5710cfec7d8edf73c4452a316dddc2",
+    "mastoras_3d/lib/services/diagnosis_matcher.dart": "f2a1a5f1aa5381f43a86c56dbe40c77b8b12bb844c9aa703dadbd070ccf8dffd",
     "mastoras_3d/lib/services/realtime_3d_generator.dart": "2b36a0349ea80f69a3e10838f39198bcfd48ee54eac9df2ff8be5ceab9395b5c"
   },
   "sofia_meta": {
-    "faults": 42,
-    "uncertain_faults": 11,
-    "high_risk_faults": 4,
-    "safety_notes": 42,
+    "faults": 47,
+    "uncertain_faults": 13,
+    "high_risk_faults": 5,
+    "safety_notes": 47,
     "all_faults_have_safety_notes": true
   },
   "question_keys": [
     "εσπασε το πομολο τησ ντουλαπασ",
     "θελω να βαλω αλυσιδεσ χιονιου στο αυτοκινητο μοπυ"
   ],
-  "updated_at": "2026-12-31T17:42:07.038445+02:00"
+  "updated_at": "2027-01-01T17:43:33.325202+02:00"
 }

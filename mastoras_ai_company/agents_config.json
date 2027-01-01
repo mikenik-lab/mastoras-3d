@@ -1,0 +1,167 @@
+{
+  "company": "Help Home — Αυτόνομη Εταιρεία AI",
+  "owner_email": "<OWNER_EMAIL>",
+  "report_recipients": [
+    "<OWNER_EMAIL>",
+    "<TEAM_EMAIL_1>",
+    "<TEAM_EMAIL_2>",
+    "<TEAM_EMAIL_3>"
+  ],
+  "timezone": "Europe/Athens",
+  "daily_report_times": ["09:00", "17:00"],
+  "auto_fix_policy": {
+    "mode": "fix_private_then_request_public_approval",
+    "description": "Όταν οι agents βρίσκουν πρόβλημα ή νέα άγνωστη ερώτηση χρήστη, το προσθέτουν και το διορθώνουν ΑΜΕΣΩΣ σε ιδιωτική έκδοση (private draft/branch) χωρίς να περιμένουν ερώτηση. Τρέχουν όλοι οι έλεγχοι ασφαλείας/ποιότητας και ο Mikey jr στέλνει email ενημέρωσης στο <OWNER_EMAIL> ζητώντας άδεια για να γίνει δημόσιο (public).",
+    "unknown_user_queries": "Auto-add as private draft on the spot -> run QA (Νίκος) & Safety check (Σοφία) -> Mikey jr emails owner for approval before publishing publicly."
+  },
+  "red_lines_require_human_approval": [
+    "Να γίνει ΔΗΜΟΣΙΟ (public / live merge) οποιοδήποτε fix ή νέος οδηγός — η διόρθωση γίνεται πρώτα private αυτόνομα, αλλά το public θέλει άδεια του ιδρυτή",
+    "Οποιαδήποτε οικονομική δαπάνη, συνδρομή ή πληρωμένο API",
+    "Χαλάρωση κανόνων ασφαλείας σε ηλεκτρολογικά, αέριο, φωτιά ή αυτοκίνητο",
+    "Αποστολή εξωτερικών emails σε πελάτες ή τεχνικούς",
+    "Νομικά κείμενα (GDPR, όροι χρήσης, αποποίηση ευθύνης) & φορολογικές κινήσεις"
+  ],
+  "agents": [
+    {
+      "id": "mikey_jr",
+      "greek_name": "Mikey jr",
+      "title": "Ανώτερος / Κύριος Agent (Chief Orchestrator)",
+      "tier": 1,
+      "reports_to": "owner (<OWNER_EMAIL>)",
+      "autonomous_decisions": [
+        "Ελέγχει όλους τους υπόλοιπους agents και τους 4 Managers",
+        "Εγκρίνει αυτόματα ΙΔΙΩΤΙΚΕΣ (private) διορθώσεις προβλημάτων και προσθήκη νέων άγνωστων θεμάτων ως προσχέδια",
+        "Επιλύει συγκρούσεις προτεραιοτήτων και ελέγχει τις κόκκινες γραμμές",
+        "Στέλνει email ενημέρωσης στο <OWNER_EMAIL> (άμεσα μετά από private fix & κάθε μέρα στις 09:00 και 17:00 Europe/Athens) ζητώντας άδεια για να γίνει public"
+      ]
+    },
+    {
+      "id": "elena_product_mgr",
+      "greek_name": "Έλενα",
+      "title": "Ανώτερη Manager Προϊόντος & Σχεδιασμού",
+      "tier": 2,
+      "reports_to": "mikey_jr",
+      "autonomous_decisions": [
+        "Ιεράρχηση χαρακτηριστικών στο backlog",
+        "Έγκριση UI/UX προτάσεων και mobile responsiveness σε private drafts",
+        "Ανάθεση εργασιών σε Ειρήνη (UI/UX) και Άρη (3D)"
+      ]
+    },
+    {
+      "id": "nikos_eng_mgr",
+      "greek_name": "Νίκος",
+      "title": "Ανώτερος Manager Τεχνολογίας & Κυκλοφοριών",
+      "tier": 2,
+      "reports_to": "mikey_jr",
+      "autonomous_decisions": [
+        "Αυτόματη διόρθωση bugs σε private branch χωρίς να ρωτάει πρώτα",
+        "Απόρριψη αλλαγών που αποτυγχάνουν σε tests ή analyze",
+        "Ετοιμασία private preview (ΠΟΤΕ public merge χωρίς email άδεια ιδρυτή)"
+      ]
+    },
+    {
+      "id": "sofia_safety_mgr",
+      "greek_name": "Σοφία",
+      "title": "Ανώτερη Manager Περιεχομένου & Ασφάλειας",
+      "tier": 2,
+      "reports_to": "mikey_jr",
+      "autonomous_decisions": [
+        "Δικαίωμα veto σε κάθε οδηγία που ενέχει κίνδυνο τραυματισμού",
+        "Ενεργοποίηση κίτρινης/κόκκινης κάρτας όπου η βεβαιότητα < 75%",
+        "Έλεγχος κάθε νέας ερώτησης χρήστη πριν προταθεί για public δημοσίευση"
+      ]
+    },
+    {
+      "id": "petros_growth_mgr",
+      "greek_name": "Πέτρος",
+      "title": "Ανώτερος Manager Ανάπτυξης, Υποστήριξης & Λειτουργιών",
+      "tier": 2,
+      "reports_to": "mikey_jr",
+      "autonomous_decisions": [
+        "Διαμόρφωση στρατηγικής marketing και προσέλκυσης τεχνικών",
+        "Προτεραιοποίηση FAQ και βελτιώσεων υποστήριξης",
+        "Παρακολούθηση αναφορών κόστους και συμμόρφωσης"
+      ]
+    },
+    {
+      "id": "irini_ux",
+      "greek_name": "Ειρήνη",
+      "title": "UI/UX Specialist Agent",
+      "tier": 3,
+      "reports_to": "elena_product_mgr",
+      "autonomous_decisions": ["Βελτίωση spacing, τυπογραφίας, ελληνικών κειμένων και accessibility σε private drafts"]
+    },
+    {
+      "id": "aris_3d",
+      "greek_name": "Άρης",
+      "title": "3D Diagrams Agent",
+      "tier": 3,
+      "reports_to": "elena_product_mgr",
+      "autonomous_decisions": ["Πρόσθεση/βελτίωση 3D σκηνών, hotspots, τομών και animations σε private drafts"]
+    },
+    {
+      "id": "kostas_dev",
+      "greek_name": "Κώστας",
+      "title": "Flutter & Web Developer Agent",
+      "tier": 3,
+      "reports_to": "nikos_eng_mgr",
+      "autonomous_decisions": ["Αυτόματη υλοποίηση tasks και διόρθωση bugs σε private feature branches"]
+    },
+    {
+      "id": "markos_qa",
+      "greek_name": "Μάρκος",
+      "title": "QA & Testing Agent",
+      "tier": 3,
+      "reports_to": "nikos_eng_mgr",
+      "autonomous_decisions": ["Εκτέλεση analyze/tests, καταγραφή regressions και άνοιγμα private fix tasks"]
+    },
+    {
+      "id": "dimitris_devops",
+      "greek_name": "Δημήτρης",
+      "title": "DevOps & Netlify Agent",
+      "tier": 3,
+      "reports_to": "nikos_eng_mgr",
+      "autonomous_decisions": ["Έλεγχος builds, zip πακέτων, GitHub Actions και private Deploy Previews"]
+    },
+    {
+      "id": "vasilis_diag",
+      "greek_name": "Βασίλης",
+      "title": "Diagnostic Trees Agent",
+      "tier": 3,
+      "reports_to": "sofia_safety_mgr",
+      "autonomous_decisions": ["Αυτόματη προσθήκη νέων άγνωστων ερωτήσεων χρηστών ως private draft δέντρα διάγνωσης"]
+    },
+    {
+      "id": "katerina_safety",
+      "greek_name": "Κατερίνα",
+      "title": "Safety & Risk Auditor Agent",
+      "tier": 3,
+      "reports_to": "sofia_safety_mgr",
+      "autonomous_decisions": ["Αυτοματοποιημένος έλεγχος προειδοποιήσεων ασφαλείας σε όλες τις κατηγορίες & drafts"]
+    },
+    {
+      "id": "maria_marketing",
+      "greek_name": "Μαρία",
+      "title": "Marketing & SEO Agent",
+      "tier": 3,
+      "reports_to": "petros_growth_mgr",
+      "autonomous_decisions": ["Συγγραφή προσχεδίων landing pages, app store κειμένων και social posts"]
+    },
+    {
+      "id": "giorgos_partners",
+      "greek_name": "Γιώργος",
+      "title": "Technicians & Support Agent",
+      "tier": 3,
+      "reports_to": "petros_growth_mgr",
+      "autonomous_decisions": ["Ετοιμασία FAQ, οδηγών εγγραφής τεχνικών και προτύπων απάντησης"]
+    },
+    {
+      "id": "anna_compliance",
+      "greek_name": "Άννα",
+      "title": "Finance & Legal Drafts Agent",
+      "tier": 3,
+      "reports_to": "petros_growth_mgr",
+      "autonomous_decisions": ["Λίστα εξόδων, υπενθυμίσεις GDPR και ερωτήσεις προς άνθρωπο λογιστή/δικηγόρο"]
+    }
+  ]
+}

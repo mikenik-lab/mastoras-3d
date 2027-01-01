@@ -1,0 +1,20 @@
+[
+  {
+    "id": "seed_1",
+    "text": "Θέλω να βάλω αλυσίδες χιονιού στο αυτοκίνητο μοπυ",
+    "issueId": "snow_chains",
+    "issueTitle": "Τοποθέτηση αλυσίδων χιονιού",
+    "wasUnknown": false,
+    "isHighRisk": false,
+    "createdAt": "2026-12-25T19:18:25+00:00"
+  },
+  {
+    "id": "seed_2",
+    "text": "έσπασε το πόμολο της ντουλάπας",
+    "issueId": "dyn_pomolo",
+    "issueTitle": "Πόμολο: έσπασε το πόμολο της ντουλάπας",
+    "wasUnknown": true,
+    "isHighRisk": false,
+    "createdAt": "2026-12-25T19:30:00+00:00"
+  }
+]

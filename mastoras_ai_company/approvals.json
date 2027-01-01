@@ -1,0 +1,9 @@
+[
+  {
+    "date": "2026-12-25",
+    "approved_by": "<OWNER_EMAIL>",
+    "decision": "approved_to_go_public",
+    "scope": "Exact Cobalt/Orange palette, snow chains 3D guide, SmartChatEngine, Sofia PASS safety fixes, automatic private-draft learning queue",
+    "github_commit": "8361fa2"
+  }
+]

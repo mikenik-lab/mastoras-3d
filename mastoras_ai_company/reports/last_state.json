@@ -1,0 +1,54 @@
+{
+  "elena_files": {
+    "mastoras_3d/assets/images/help_home_logo.png": "f143ef5bf5c272f1db11dc76aca0c4c5aff34e6ca187c705548dd4b210bc0d14",
+    "mastoras_3d/lib/main.dart": "d2f6b134abddef55a5d92f64f4eb8c2c3ea018d2cb28ff5d000ff68813016552",
+    "mastoras_3d/lib/screens/chat_screen.dart": "922766cb56245c0ffb4a99d676d99365e79fd9a33566311f6bda70fa1980b593",
+    "mastoras_3d/lib/screens/diagram_3d_screen.dart": "888f1bd6613a1f5f2a17c8c8b057bf1e88aa9998acf91681d0df4ab4d5888b10",
+    "mastoras_3d/lib/screens/home_screen.dart": "352f07eebf716565622f3896d137a283d59fcf28aebef8e9a90319e309887558",
+    "mastoras_3d/lib/screens/technicians_screen.dart": "fbc91909aef4cb8f906c37aab067391ce30b9bf3fe5d8c5c1852888227a9c030",
+    "mastoras_3d/lib/widgets/viewer_3d_widget.dart": "7a8c7907ba7f385769b7d1374faf95615311a63b5bcad8774f6e6b69fc5d1698",
+    "mastoras_3d/web/favicon.png": "ea1458012a10d227cebc2b518d04aa2ffaf0660499432b6e70a3b0e0ce236fe8",
+    "mastoras_3d/web/icons/Icon-192.png": "7604b4db7495d17cc49c8e51a066acc1cb7ec1a269b808eacdbe71f01ebfd596",
+    "mastoras_3d/web/icons/Icon-512.png": "c1c2445a7f7429fe3bee5014039584e6ed533b459ba5d09781efd9ce4e71d111",
+    "mastoras_3d/web/icons/Icon-maskable-192.png": "45a31abf941e1c0da37341d75c983b330dc2d8438363aeeea2d566fdb701e0bb",
+    "mastoras_3d/web/icons/Icon-maskable-512.png": "74ed0b7dd5b7a4e7d9aa8038bcac390d2ca98ebb0d0a86502380240d5d42ef10",
+    "mastoras_3d/web/index.html": "acc724d6cc2feb169c4b4befdf3422006599844598d600f9b4ee875e1a0a1fbc",
+    "mastoras_3d/web/manifest.json": "27fdff8c87c0627a53c62c176946db69d9fffe492cc5c9d06eb912ca9ce8528a"
+  },
+  "nikos_files": {
+    "docs/index.html": "eba4dd5ac9c2d4c82e5ff8d0af9eeea7f2d88428656232d3d716a1d1a1fb2618",
+    "mastoras_3d/lib/models/repair_models.dart": "14673a5f7b6f769c538002d38efc4821f19a48d0dbe3dcc680c0f2e10e763fc9",
+    "mastoras_3d/lib/services/diagnosis_matcher.dart": "fc1a05a2bd32a3e01d508b8405db9fa6b2c459240116aeba704b3f1aa5ddbfb2",
+    "mastoras_3d/lib/services/learning_queue_service.dart": "dda58ede91b09e4e392705ff23de0e8a9ecac6b799a66a9b2b210e79a768cf47",
+    "mastoras_3d/lib/services/places_service.dart": "761a94632aae44558593ba24649d45d9b230d5fb0aaea4c9fe91f5a9b3bf2ca0",
+    "mastoras_3d/lib/services/question_log_service.dart": "4e5ab2af013395ba4e86500fe41f97b2556871270295cee6bcaa117285f57035",
+    "mastoras_3d/lib/services/realtime_3d_generator.dart": "2b36a0349ea80f69a3e10838f39198bcfd48ee54eac9df2ff8be5ceab9395b5c",
+    "mastoras_3d/lib/services/smart_chat_engine.dart": "e768d0d112fe1da7cfa0ba75f9915c7d4323fa5e328df3d512257adb1d3b4d0f",
+    "mastoras_3d/lib/services/voice_photo_service.dart": "24267d6a7fd04d2ac13e471b9e415f6be859dd0b49d304199b95bf724ff19eb8",
+    "mastoras_3d/lib/state/app_state.dart": "c8a61a9e4700124532940c2b36b8d9d0791c2ce98b0243d1e3c683f74625bc0d",
+    "mastoras_3d/pubspec.yaml": "c274d4d6f728670a50466ea3e31ecd910f591e5b2e367d137f497a69b8cd0cb4",
+    "mastoras_3d/test/widget_test.dart": "44e8897918eec94e745a6b0f93512f83a7a8577fed5df2cbe9179bfb3b603850"
+  },
+  "nikos_meta": {
+    "dart_files": 16,
+    "test_files": 1,
+    "web_build_ready": true
+  },
+  "sofia_files": {
+    "mastoras_3d/lib/data/repair_catalog.dart": "e3eaadf8dcfb432d58fc877e4e2e172c87b1b06d8b9135194a247c44817b03c0",
+    "mastoras_3d/lib/services/diagnosis_matcher.dart": "fc1a05a2bd32a3e01d508b8405db9fa6b2c459240116aeba704b3f1aa5ddbfb2",
+    "mastoras_3d/lib/services/realtime_3d_generator.dart": "2b36a0349ea80f69a3e10838f39198bcfd48ee54eac9df2ff8be5ceab9395b5c"
+  },
+  "sofia_meta": {
+    "faults": 42,
+    "uncertain_faults": 11,
+    "high_risk_faults": 4,
+    "safety_notes": 42,
+    "all_faults_have_safety_notes": true
+  },
+  "question_keys": [
+    "εσπασε το πομολο τησ ντουλαπασ",
+    "θελω να βαλω αλυσιδεσ χιονιου στο αυτοκινητο μοπυ"
+  ],
+  "updated_at": "2026-12-31T17:42:07.038445+02:00"
+}

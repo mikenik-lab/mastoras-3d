@@ -1,0 +1,77 @@
+name: Daily 09:00 & 17:00 Help Home Report (Mikey jr)
+
+on:
+  schedule:
+    # 09:00 Europe/Athens -> 06:00 UTC (summer EEST) & 07:00 UTC (winter EET)
+    - cron: '0 6 * * *'
+    - cron: '0 7 * * *'
+    # 17:00 Europe/Athens -> 14:00 UTC (summer EEST) & 15:00 UTC (winter EET)
+    - cron: '0 14 * * *'
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check if it is 09:00 or 17:00 in Europe/Athens
+        id: tz_check
+        run: |
+          HOUR=$(TZ="Europe/Athens" date +%H)
+          echo "Athens hour: $HOUR"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            if [ "$HOUR" -lt 13 ]; then
+              echo "reason=morning_09_00" >> "$GITHUB_OUTPUT"
+            else
+              echo "reason=afternoon_17_00" >> "$GITHUB_OUTPUT"
+            fi
+          elif [ "$HOUR" = "09" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "reason=morning_09_00" >> "$GITHUB_OUTPUT"
+          elif [ "$HOUR" = "17" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "reason=afternoon_17_00" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.tz_check.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        if: steps.tz_check.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Mikey jr Orchestrator & Send Email
+        if: steps.tz_check.outputs.run == 'true'
+        env:
+          APP_DIR: ${{ github.workspace }}/mastoras_3d
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          QUESTIONS_SHEET_URL: ${{ secrets.QUESTIONS_SHEET_URL }}
+        run: |
+          python3 mastoras_ai_company/orchestrator.py --send-email --reason "${{ steps.tz_check.outputs.reason }}"
+
+      - name: Save updated snapshot if anything changed
+        if: steps.tz_check.outputs.run == 'true'
+        run: |
+          git config user.name "Mikey jr (Help Home)"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add mastoras_ai_company/reports/last_state.json mastoras_ai_company/reports/analyzed_questions.json
+          if git diff --staged --quiet; then
+            echo "No state change to commit."
+          else
+            git commit -m "chore(mikey_jr): update last reported state"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
